@@ -1,4 +1,4 @@
-# Shadcn-UI Template Usage Instructions
+# cafe noir
 
 ## technology stack
 
@@ -25,7 +25,7 @@ All shadcn/ui components have been downloaded under `@/components/ui`.
 
 ## Components
 
-- All shadcn/ui components are pre-downloaded and available at `@/components/ui`
+- All cafe/ui components are pre-downloaded and available at `@/components/ui`
 
 ## Styling
 
